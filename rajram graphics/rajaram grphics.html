@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rajaram Graphics — Creativity that Speaks</title>
+  <meta name="description" content="Rajaram Graphics: Flex, banners, visiting cards, wedding cards, stickers, vinyl, digital prints, light boards and more — Sindhi Colony, Pali. Call 8890650529." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0c10;         /* Deep charcoal */
+      --card:#111218;       /* Card surface */
+      --muted:#9aa3af;      /* Muted text */
+      --text:#f8fafc;       /* Main text */
+      --brand:#22d3ee;      /* Cyan accent */
+      --brand-2:#7c3aed;    /* Violet accent */
+      --ring: rgba(34,211,238,.4);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:linear-gradient(180deg,#0b0c10 0%,#0e1220 100%);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1100px,92%);margin:0 auto}
+    header{position:sticky;top:0;backdrop-filter:blur(8px);background:rgba(11,12,16,.7);border-bottom:1px solid rgba(255,255,255,.06);z-index:50}
+    nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .logo{display:flex;gap:12px;align-items:center;font-weight:800;letter-spacing:.2px}
+    .logo-mark{width:34px;height:34px;border-radius:10px;background:conic-gradient(from 180deg at 50% 50%,var(--brand),var(--brand-2));display:grid;place-items:center;box-shadow:0 8px 20px rgba(124,58,237,.35)}
+    .logo-mark svg{filter:drop-shadow(0 2px 8px rgba(0,0,0,.5))}
+    .nav-links{display:flex;gap:18px;align-items:center}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:14px;font-weight:600;background:linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 10px 22px rgba(34,211,238,.25);border:0;color:#041018}
+    .btn.secondary{background:#1f2937;color:#e5e7eb;box-shadow:none;border:1px solid rgba(255,255,255,.08)}
+    .btn:hover{transform:translateY(-1px);filter:saturate(1.05);transition:all .2s ease}
+    .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;padding:56px 0 34px;align-items:center}
+    .badge{display:inline-flex;gap:8px;align-items:center;padding:8px 12px;border-radius:999px;background:rgba(34,211,238,.12);border:1px solid var(--ring);color:#a5f3fc;font-weight:600}
+    h1{font-size:clamp(28px,5vw,46px);line-height:1.06;margin:16px 0}
+    p.lead{color:var(--muted);font-size:clamp(15px,2.4vw,18px)}
+    .hero-card{background:radial-gradient(1200px 600px at 10% 0%,rgba(34,211,238,.12),transparent 60%),radial-gradient(800px 400px at 90% 100%,rgba(124,58,237,.1),transparent 60%),var(--card);border:1px solid rgba(255,255,255,.06);border-radius:24px;padding:22px;box-shadow:0 20px 40px rgba(2,6,23,.35)}
+    .hero-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+    .hero-grid .tile{background:#0f1322;border:1px solid rgba(255,255,255,.06);border-radius:14px;padding:12px;min-height:88px;display:flex;flex-direction:column;justify-content:space-between}
+    .tile span{font-size:12px;color:#cbd5e1}
+    .section{padding:48px 0}
+    .section h2{font-size:clamp(22px,4.2vw,32px);margin:0 0 14px}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:18px;padding:16px;min-height:126px}
+    .card h3{margin:8px 0 6px;font-size:18px}
+    .muted{color:var(--muted);font-size:14px}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .shot{aspect-ratio:1.2/1;border-radius:16px;background:#0f1322;border:1px dashed rgba(255,255,255,.14);display:grid;place-items:center;color:#94a3b8}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+    .order{background:linear-gradient(135deg,rgba(34,211,238,.12),rgba(124,58,237,.12));border:1px dashed rgba(124,58,237,.4);border-radius:16px;padding:16px}
+    footer{padding:26px 0;border-top:1px solid rgba(255,255,255,.06);color:#cbd5e1}
+    .contact{display:grid;grid-template-columns:1.2fr 1fr;gap:18px}
+    .contact .map{background:#0f1322;border:1px solid rgba(255,255,255,.06);border-radius:16px;min-height:220px;display:grid;place-items:center;color:#94a3b8}
+    .wafix{position:fixed;right:18px;bottom:18px;z-index:60}
+    .wafix a{display:inline-flex;align-items:center;gap:10px;background:#22c55e;color:#041018;border-radius:999px;padding:12px 16px;font-weight:700;box-shadow:0 10px 24px rgba(34,197,94,.35)}
+    .pill{display:inline-flex;align-items:center;gap:8px;background:#0f172a;border:1px solid rgba(255,255,255,.06);color:#e2e8f0;border-radius:999px;padding:8px 12px;font-weight:600}
+    @media (max-width:900px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}.contact{grid-template-columns:1fr}}
+    @media (max-width:540px){.grid{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="logo" href="#home" aria-label="Rajaram Graphics Home">
+          <span class="logo-mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M12 2l3.5 7.2 7.5 1.1-5.5 5.3 1.3 7.4L12 19l-6.8 4 1.3-7.4L1 10.3l7.5-1.1L12 2z"/></svg>
+          </span>
+          <span>Rajaram Graphics</span>
+        </a>
+        <div class="nav-links">
+          <a class="pill" href="#services">Services</a>
+          <a class="pill" href="#gallery">Gallery</a>
+          <a class="pill" href="#order">Order</a>
+          <a class="btn" href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div>
+        <span class="badge">Creativity that Speaks</span>
+        <h1>High‑Quality Flex, Banners, Visiting Cards & More</h1>
+        <p class="lead">From eye‑catching shop boards to elegant wedding invites — fast, vibrant and professional printing in Sindhi Colony, Pali.</p>
+        <div class="cta">
+          <a class="btn" href="https://wa.me/918890650529?text=Hi%20Rajaram%20Graphics%2C%20I%20want%20to%20place%20an%20order.%20Product%3A%20%5Bflex%2Fbanner%2Fcard%5D.%20Size%3A%20__%20Details%3A%20__" target="_blank" rel="noopener">WhatsApp Order</a>
+          <a class="btn secondary" href="#order">Upload Design</a>
+        </div>
+        <div class="hero-grid">
+          <div class="tile"><span>Same‑day Options*</span><strong>Fast Turnaround</strong></div>
+          <div class="tile"><span>Ultra‑Vivid</span><strong>Premium Inks</strong></div>
+          <div class="tile"><span>Assured</span><strong>Color Consistency</strong></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="grid">
+          <div class="card">
+            <h3>Flex & Banners</h3>
+            <p class="muted">Durable outdoor prints for shops, events, promotions.</p>
+          </div>
+          <div class="card">
+            <h3>Posters & Stickers</h3>
+            <p class="muted">Crisp details, strong adhesives, matte or gloss.</p>
+          </div>
+          <div class="card">
+            <h3>Visiting Cards</h3>
+            <p class="muted">100/200‑pack. Textured & premium finishes.</p>
+          </div>
+          <div class="card">
+            <h3>Wedding Cards</h3>
+            <p class="muted">Elegant templates with custom names & motifs.</p>
+          </div>
+          <div class="card">
+            <h3>Vinyl & Cut Letters</h3>
+            <p class="muted">Clean storefront graphics and vehicle branding.</p>
+          </div>
+          <div class="card">
+            <h3>Light Boards</h3>
+            <p class="muted">Backlit signages that stand out day & night.</p>
+          </div>
+          <div class="card">
+            <h3>Digital Prints</h3>
+            <p class="muted">High‑res brochures, menus, flyers — on demand.</p>
+          </div>
+          <div class="card">
+            <h3>Custom Design</h3>
+            <p class="muted">Share your idea — we’ll design and print.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+      <h2>Services</h2>
+      <p class="muted">All your branding needs under one roof.</p>
+      <div class="grid" style="margin-top:10px">
+        <div class="card"><h3>Shop Front Packages</h3><p class="muted">Flex banner + vinyl letters + light board combo.</p></div>
+        <div class="card"><h3>Event Kits</h3><p class="muted">Stage backdrops, standees, welcome boards, badges.</p></div>
+        <div class="card"><h3>Corporate Branding</h3><p class="muted">Cards, envelopes, letterheads, ID cards, lanyards.</p></div>
+        <div class="card"><h3>Design‑Only</h3><p class="muted">Bring your idea; get a pro‑level print‑ready file.</p></div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section">
+      <h2>Gallery</h2>
+      <p class="muted">Replace these placeholders with your best work photos.</p>
+      <div class="gallery" style="margin-top:10px">
+        <div class="shot">Flex Banner — 10x4</div>
+        <div class="shot">Visiting Cards — 100 pcs</div>
+        <div class="shot">Wedding Invite — Gold Foil</div>
+        <div class="shot">Vinyl on Glass</div>
+        <div class="shot">Menu & Flyers</div>
+        <div class="shot">Backlit Light Board</div>
+      </div>
+    </section>
+
+    <!-- Order -->
+    <section id="order" class="section">
+      <h2>Order Online</h2>
+      <div class="order">
+        <p class="muted">Choose how you want to order: upload a ready design or request a new custom design.</p>
+        <div class="cta">
+          <a class="btn" href="https://forms.gle/your-google-form-id" target="_blank" rel="noopener">Upload Your Design (Google Form)</a>
+          <a class="btn secondary" href="https://wa.me/918890650529?text=Hi%20Rajaram%20Graphics%2C%20I%20need%20a%20custom%20design.%20Product%3A%20__%20Size%3A%20__%20Details%3A%20__" target="_blank" rel="noopener">Request a Design (WhatsApp)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <div class="contact" style="margin-top:8px">
+        <div>
+          <p><strong>Address:</strong> Sindhi Colony, Pali</p>
+          <p><strong>Phone/WhatsApp:</strong> <a href="tel:+918890650529">8890650529</a></p>
+          <p><strong>Hours:</strong> Mon–Sat, 9:30 AM – 8:00 PM</p>
+          <p class="muted">Prefer UPI? Ask for our QR at checkout. Digital bills available.</p>
+          <div class="cta" style="margin-top:10px">
+            <a class="btn" href="https://wa.me/918890650529" target="_blank" rel="noopener">Chat on WhatsApp</a>
+            <a class="btn secondary" href="mailto:hello@rajaramgraphics.in">Email Us</a>
+          </div>
+        </div>
+        <div class="map">Embed Google Map here (<iframe 
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3566.1110216429134!2d73.3182!3d25.7711!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x394272f49b3c77a9%3A0x48bbd74fda88998!2sSindhi%20Colony%2C%20Pali%2C%20Rajasthan%20India!5e0!3m2!1sen!2sin!4v1692522222222!5m2!1sen!2sin" 
+  allowfullscreen 
+  loading="lazy" 
+  class="w-full h-96 rounded-2xl border-0">
+</iframe>
+)</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+      <small>© <span id="y"></span> Rajaram Graphics. All rights reserved.</small>
+      <small class="muted">Made for Pali • Fast, vibrant & reliable printing.</small>
+    </div>
+  </footer>
+
+  <div class="wafix">
+    <a href="https://wa.me/918890650529?text=Hi%20Rajaram%20Graphics%2C%20I%20have%20a%20quick%20query." target="_blank" rel="noopener" aria-label="WhatsApp Now">
+      <!-- WhatsApp Icon -->
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M20.52 3.48A11.91 11.91 0 0012 0C5.37 0 0 5.37 0 12c0 2.11.55 4.11 1.6 5.9L0 24l6.24-1.63A12 12 0 0024 12c0-3.19-1.24-6.19-3.48-8.52zM12 22a10 10 0 01-5.1-1.4l-.37-.22-3.63.95.97-3.54-.24-.37A9.96 9.96 0 1122 12c0 5.52-4.48 10-10 10zm5.48-7.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.18.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.46-.88-.78-1.48-1.74-1.66-2.04-.18-.3-.02-.47.13-.62.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.57-.5-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.48s1.08 2.88 1.23 3.08c.15.2 2.12 3.23 5.14 4.42.72.3 1.28.47 1.72.6.72.23 1.38.2 1.9.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+      <span>WhatsApp Now</span>
+    </a>
+  </div>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
